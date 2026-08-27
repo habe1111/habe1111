@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Hiroshi Abe
 
-40年以上のエンジニアキャリアを持ち、現在は **「衛星データ × WebGIS × AI」** を掛け合わせた最先端のWebアプリケーションや、音声・画像認識AIを用いた実証実験（PoC）の高速開発を専門としています。
+40年以上のエンジニアキャリアを持ち、現在は **「宇宙衛星データ × WebGIS × 先端AI」** を掛け合わせた、製品クオリティの実証実験（PoC）システムのワンストップ高速開発を専門としています。
 
-低レイヤ（C/C++）の堅牢な基礎体力と、モダンなWebフロントエンド（Next.js / TypeScript）を両輪で操るフルスタックエンジニアです。製品企画やマーケティングの経験も長いため、ビジネスゴールを見据えたプロトタイプ開発、AIエージェント（Claude Code等）を駆使した超高効率なワンストップ開発を得意としています。
+低レイヤ（C/C++）の堅牢なコンピュータサイエンスの基礎体力と、最先端のWebフロントエンド（Next.js 16 / TypeScript / Tailwind CSS v4）を両輪で操るフルスタックエンジニアです。ビジネスゴールを見据えた製品企画・マーケティングから、AIエージェント（Claude Code / Antigravity）を駆使した超高効率な現代の開発プロセスまでを体現しています。
 
 ※業務コードはすべて非公開（Private）となっていますが、日々の開発アクティビティはContributions（草）として反映されています。
 
@@ -10,24 +10,27 @@
 
 ## 🚀 Technical Skills
 
-### ✨ Frontend & WebGIS
-- **Languages/Frameworks:** TypeScript, JavaScript, Next.js, React, Tailwind CSS
-- **GIS:** WebGIS (Mapbox, Leaflet, OpenLayers) / 3D地形・時系列可視化
+### ✨ Frontend, WebGIS & Mobile
+- **Core Stacks:** TypeScript, JavaScript, Next.js 16 (App Router), React 18, Tailwind CSS v4, Recharts
+- **WebGIS:** MapLibre GL JS, MapTiler (3D Terrain / 時系列可視化 / 3Dスピン自動回転実装)
+- **PWA/Mobile:** レresponsive・セーフエリア対応, オフラインモード (localStorage / 端末内データキャッシュ)
 
-### 🤖 AI & Data Analysis
-- **Frameworks:** Python, PyTorch (Apple Silicon / mps環境チューニング)
-- **Audio/Speech:** 音源分離、ゼロショット音声生成・ボイスチェンジャー (Seed-VC)
-- **Vision:** 物体検出・画像認識 (YOLOv8)
-- **LLM:** ローカルLLM構築 (DeepSeek-R1等), AIエージェント開発 (Claude Code / Antigravity)
-- **Space Data:** SAR（合成開口レーダー）衛星データ解析 (QPS-SAR等)
+### 🤖 AI, LLM & Space Data
+- **Space Data:** QPS-SAR（合成開口レーダー）衛星データ解析, 光学衛星画像処理
+- **Vision:** YOLOv8による物体検出・自動カウントデータ化
+- **Audio/Speech:** 音源分離 (周波数スペクトル学習 / DigiOnSound U), ゼロショット音声生成 (Seed-VC)
+- **LLM/Agents:** ローカルLLM構築 (DeepSeek-R1等), AIエージェント開発連携 (Claude Code / MCP / Antigravity)
 
-### 🏗️ Backend & Core Tech
-- **Languages:** Node.js, Java, C++, C, Assembler, COBOL, Fortran
+### 🏗️ Backend, Infrastructure & Security
+- **Backend Languages:** Node.js (API Routes), Java, C++, C, Assembler, COBOL, Fortran
+- **Database:** PostgreSQL (Neon / Amazon RDS), 行ロックを用いた冪等な非同期キュー設計
+- **Cloud/Infra:** Google Cloud Run (無料枠最適化運用 / scale-to-zero), AWS (ECS Fargate / EC2 + Docker compose / EventBridge)
+- **Security/Auth:** WebAuthn認証（パスキー/パスワードレスログイン実装）, HTTPOnly Cookie認証, パスワードソルトハッシュ化
 
 ---
 
 ## ✍️ Technical Articles & Portfolio (DiXiM Style)
-自ら検証した最先端AIの技術実績をブログで発信しています。ぜひご覧ください。
+自ら検証・開発した最先端IT・AIの実績をブログで発信しています。ぜひご覧ください。
 
 - 📡 **[宇宙からクルマを数えてみたら、"日常"という名の風景が見えてきた](https://digion.com)**
   - *YOLOv8を用いた宇宙からの光学衛星画像解析と地上物体の自動カウント検証*
@@ -44,4 +47,4 @@
 
 ## 📫 Contact
 12月よりフリーランス（AI開発業）として独立開業予定です。
-フルリモートでの新規事業立ち上げ、AI・WebGISのPoC開発、技術顧問などのご相談がございましたら、お気軽にご連絡ください。
+フルリモートでの新規事業立ち上げ、AI・WebGISのPoC開発、技術顧問、クラウド移行設計などのご相談がございましたら、お気軽にご連絡ください。
