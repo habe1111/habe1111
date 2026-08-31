@@ -32,15 +32,15 @@
 ## ✍️ Technical Articles & Portfolio (DiXiM Style)
 自ら検証・開発した最先端IT・AIの実績をブログで発信しています。ぜひご覧ください。
 
-- 📡 **[宇宙からクルマを数えてみたら、"日常"という名の風景が見えてきた](https://digion.com)**
-  - *YOLOv8を用いた宇宙からの光学衛星画像解析と地上物体的自動カウント検証*
-- 🗣️ **[生成AIボイスチェンジャーで、音声の可能性が爆上がり！](https://digion.com)**
-  - *Seed-VCを活用したゼロショット音声生成とMacローカル環境での高速化*
-- 💻 **[ローカルLLMでもここまでできる！最新AIの実力を試してみたら意外な結着に…？](https://digion.com)**
-  - *手元PC環境（DeepSeek等含む）での最新LLMの動作検証と実用性評価*
-- 🎵 **[音楽生成AIだけじゃない、AIで音楽がもっと面白くなる！](https://digion.com)**
+- 🎵 **[音楽生成AIだけじゃない、AIで音楽がもっと面白くなる！](https://support.digion.com/blog/2024/10/digionsound_u/)**
   - *周波数スペクトル学習を用いたマルチトラック音源分離技術のWebブラウザ実装（CEATEC出展）*
-- 🛡️ **[AIサイバーセキュリティ最前線 〜AIに攻撃させてみたら、ちょっと怖かった話〜](https://digion.com)**
+- 🗣️ **[生成AIボイスチェンジャーで、音声の可能性が爆上がり！](https://support.digion.com/blog/2025/01/ai_voice_changer/)**
+  - *Seed-VCを活用したゼロショット音声生成とMacローカル環境での高速化*
+- 💻 **[ローカルLLMでもここまでできる！最新AIの実力を試してみたら意外な結着に…？](https://support.digion.com/blog/2025/03/new_llm/)**
+  - *手元PC環境（DeepSeek等含む）での最新LLMの動作検証と実用性評価*
+- 📡 **[宇宙からクルマを数えてみたら、"日常"という名の風景が見えてきた](https://support.digion.com/blog/2025/07/yolov8/)**
+  - *YOLOv8を用いた宇宙からの光学衛星画像解析と地上物体的自動カウント検証*
+- 🛡️ **[AIサイバーセキュリティ最前線 〜AIに攻撃させてみたら、ちょっと怖かった話〜](https://support.digion.com/blog/2026/02/aicybersecurity/)**
   - *AIを用いたサイバーセキュリティの攻防実証とリスク検証*
 
 ---
