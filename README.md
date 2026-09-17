@@ -20,14 +20,34 @@ Four decades of low-level work in C/C++ and assembler shaped how I design: syste
 
 > 「宇宙衛星データ × WebGIS × 先端AI」が交わる領域で、市場調査から要件定義・UI/UX・実装・クラウド設計までを単独かつ高速に形にしています。C/C++ やアセンブラで培った低レイヤの設計思想を土台に、現在は TypeScript / Next.js / Python と AI エージェントを組み合わせた開発を実践しています。
 
-## Focus / 注力領域
+## Services / ご支援できること
 
-- **Satellite data × WebGIS × AI** — remote monitoring and automated assessment<br>
-  衛星データ（SAR・光学）× WebGIS × AI による遠隔監視・自動判定
-- **AI-agent-driven development** — spec generation, automated QA, docs kept in sync<br>
-  AI エージェントを組み込んだ開発プロセス（仕様生成・自動QA・ドキュメント同期）
+- **PoC development, end to end** — market research, requirements, UI/UX, implementation, and cloud architecture, delivered solo and fast<br>
+  PoC開発の一気通貫：市場調査・要件定義・UI/UXデザイン・実装・クラウド設計までを単独かつ高速に
+- **Satellite data × WebGIS × AI** — product development and technical advisory around optical/SAR imagery and map platforms<br>
+  衛星データ（光学・SAR）× WebGIS × AI を組み合わせたプロダクト開発・技術顧問
+- **Modern web with AI built in** — Next.js / TypeScript applications, and AI features retrofitted into existing systems<br>
+  Next.js／TypeScript によるモダンWebアプリケーション開発、既存システムへのAI機能実装
+- **AI-agent development process** — designing and installing agent-driven workflows; consulting on developer productivity<br>
+  AIエージェントを活用した開発プロセス構築・生産性改善コンサルティング
 - **Applied ML prototyping** — object detection, source separation, zero-shot voice, local LLMs<br>
-  応用 ML のプロトタイピング（物体検出・音源分離・ゼロショット音声生成・ローカル LLM）
+  応用MLのプロトタイピング（物体検出・音源分離・ゼロショット音声生成・ローカルLLM）
+- **Cloud design and migration** — Google Cloud Run and AWS, with cost and dependency planning<br>
+  クラウドインフラの設計・移行（Google Cloud Run／AWS）、移行コストと依存関係の棚卸しを含む
+
+## Strengths / 強み
+
+**A rare combination, built to product quality**<br>
+Satellite data (optical and SAR), multi-provider WebGIS, and applied AI — a combination in growing demand across smart cities, disaster prevention, and agriculture. I take it from an abstract business idea through frontend, backend, AI model, and cloud infrastructure on my own.<br>
+スマートシティ・防災・農業などで需要が高まる「衛星データ（光学・SAR）」「マルチWebGIS」「先端AI」の組み合わせに深い知見を持ちます。抽象的なビジネスアイデアから、フロントエンド・バックエンド・AIモデルの実装・クラウドインフラ設計までを1人で高速に成立させられます。
+
+**Development productivity with AI agents**<br>
+Coding agents such as Claude Code are part of my everyday setup, not an experiment. Automating the mechanical work — code, documentation, test evidence — buys back the time that actually matters: deciding what is worth building.<br>
+Claude Code や Antigravity などのコーディングエージェントを実務の右腕として組み込んでいます。細かなコーディングや手作業、ドキュメント生成を自動化・抽象化することで、「何をつくるべきか」という本質的な価値設計に時間を割く開発プロセスを実践しています。
+
+**Engineering that speaks business**<br>
+Years spent across design, product planning, R&D, and marketing mean I work backwards from "will the market want this" and "can this become a business", not only "is it technically possible". Specs written that way keep rework during requirements definition to a minimum.<br>
+デザイン・製品企画・研究開発・マーケティングの各部門を横断してきたため、「技術的に可能か」だけでなく「市場に求められるか」「事業化できるか」の視点から仕様を逆算できます。ビジネスゴールを見据えた仕様策定により、要件定義段階での手戻りを最小限に抑えます。
 
 ## Tech Stack / 技術スタック
 
@@ -39,6 +59,7 @@ Four decades of low-level work in C/C++ and assembler shaped how I design: syste
 | **AI / ML** | YOLOv8 · PyTorch (Apple Silicon / mps) · Seed-VC · Local LLM · Claude Code / MCP |
 | **Cloud** | Google Cloud Run · AWS (ECS Fargate, EC2) · Neon (PostgreSQL) · GitHub Actions |
 | **Security** | WebAuthn / Passkey · HTTPOnly Cookie authorization · TLS |
+| **Business** | Market research · Product planning · Marketing strategy · Technical writing and evangelism |
 | **Roots** | Assembler · COBOL · Fortran — 18 years on control and mission-critical systems |
 
 <!-- ─────────────────────────────────────────────────────────────
@@ -75,6 +96,15 @@ Hands-on verifications of emerging AI, written up for a general audience on the 
 | --- | --- | --- |
 | **2003–2026** | **DigiOn,&nbsp;Inc.** | Product planning, R&D, and marketing. Led solo PoC work across AI, audio/image analysis, satellite data, and WebGIS.<br>株式会社デジオン — 製品企画・研究開発・マーケティングを歴任。AI・音響／画像解析・衛星データ・WebGIS を横断する PoC を単独で主導。 |
 | **1985–2003** | **NJK&nbsp;Corp.**<br><sub>now&nbsp;NTT&nbsp;DATA&nbsp;NJK</sub> | Industrial, control, and mission-critical systems in assembler, C, COBOL, and Fortran.<br>株式会社NJK（現：株式会社NTTデータNJK）— 産業用・制御系・基幹系システムの開発。 |
+
+<!-- ─────────────────────────────────────────────────────────────
+     ニュースリリース後に職務経歴書を公開する場合は、下記の節を有効にしてください。
+
+## Résumé / 職務経歴書
+
+- [職務経歴書 (PDF)](./docs/職務経歴書.pdf)
+
+───────────────────────────────────────────────────────────── -->
 
 ## Availability / 稼働について
 
