@@ -20,6 +20,18 @@ Four decades of low-level work in C/C++ and assembler shaped how I design: syste
 
 > 「宇宙衛星データ × WebGIS × 先端AI」が交わる領域で、市場調査から要件定義・UI/UX・実装・クラウド設計までを単独かつ高速に形にしています。C/C++ やアセンブラで培った低レイヤの設計思想を土台に、現在は TypeScript / Next.js / Python と AI エージェントを組み合わせた開発を実践しています。
 
+## Verification Projects / 技術検証
+
+Working prototypes, each built to answer one practical question: can this technology actually be used in a product? Every repository records what was compared, what was measured, and why each choice was made.<br>
+「この技術は実務で使えるか」を、動くものを作って確かめた記録です。各リポジトリに、比べたこと・測った結果・選んだ理由を残しています。
+
+<!-- 新しい検証を公開したら、表の先頭に 1 行足す（新しいものを上に）。
+     書き方：1 行目にリポジトリ名と公開年月、2 列目に「何を確かめたか」を英語と日本語で、3 列目に主な技術。 -->
+
+| Project | What it verifies / 確かめたこと | Stack |
+| --- | --- | --- |
+| **[sat-ai-vision](https://github.com/habe1111/sat-ai-vision)**<br><sub>2026-10</sub> | Draw an area on the map; the local server analyzes that aerial photo and an on-device VLM describes it in Japanese. Commercial imagery terms were checked against primary sources; the land-cover resolution and the VLM were chosen by measuring and blind-scoring six sites.<br>地図で囲んだ範囲の空中写真を手元のサーバーで解析し、ローカルの AI が日本語で説明する Web アプリ。商用画像の利用規約を一次資料で確かめて国土地理院の写真を採用し、土地被覆を推論する解像度と AI のモデルは 6 地点の実測と盲検採点で決めました。 | Next.js 16 · MapLibre GL JS · ONNX Runtime (FLAIR-INC) · Ollama (Gemma 4) |
+
 ## Services / ご支援できること
 
 - **PoC development, end to end** — market research, requirements, UI/UX, implementation, and cloud architecture, delivered solo and fast<br>
@@ -56,23 +68,11 @@ Years spent across design, product planning, R&D, and marketing mean I work back
 | **Languages** | TypeScript · JavaScript · Python · C / C++ · Java |
 | **Frontend** | Next.js 16 (App Router) · React 18 · Tailwind CSS v4 · Recharts |
 | **WebGIS** | MapLibre GL JS · MapTiler · Mapbox · 3D terrain · time-series visualization |
-| **AI / ML** | YOLOv8 · PyTorch (Apple Silicon / mps) · Seed-VC · Local LLM · Claude Code / MCP |
+| **AI / ML** | YOLOv8 · PyTorch (Apple Silicon / mps) · ONNX Runtime · Seed-VC · Local LLM / VLM (Ollama) · Claude Code / MCP |
 | **Cloud** | Google Cloud Run · AWS (ECS Fargate, EC2) · Neon (PostgreSQL) · GitHub Actions |
 | **Security** | WebAuthn / Passkey · HTTPOnly Cookie authorization · TLS |
 | **Business** | Market research · Product planning · Marketing strategy · Technical writing and evangelism |
 | **Roots** | Assembler · COBOL · Fortran — 18 years on control and mission-critical systems |
-
-<!-- ─────────────────────────────────────────────────────────────
-     リポジトリを公開したら、この節のコメントを外して使ってください。
-
-## Selected Work / 主な公開プロジェクト
-
-|  |  |
-| --- | --- |
-| [repository-name](https://github.com/habe1111/repository-name) | One-line description<br>一行説明 |
-| [repository-name](https://github.com/habe1111/repository-name) | One-line description<br>一行説明 |
-
-───────────────────────────────────────────────────────────── -->
 
 ## Writing / 執筆記事
 
