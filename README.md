@@ -30,7 +30,7 @@ Working prototypes, each built to answer one practical question: can this techno
 
 | Project | What it verifies / 確かめたこと | Stack |
 | --- | --- | --- |
-| **[sat-ai-vision](https://github.com/habe1111/sat-ai-vision)**<br><sub>2026-10</sub> | Draw an area on the map; the local server analyzes that aerial photo and an on-device VLM describes it in Japanese. Commercial imagery terms were checked against primary sources; the land-cover resolution and the VLM were chosen by measuring and blind-scoring six sites.<br>地図で囲んだ範囲の空中写真を手元のサーバーで解析し、ローカルの AI が日本語で説明する Web アプリ。商用画像の利用規約を一次資料で確かめて国土地理院の写真を採用し、土地被覆を推論する解像度と AI のモデルは 6 地点の実測と盲検採点で決めました。 | Next.js 16 · MapLibre GL JS · ONNX Runtime (FLAIR-INC) · Ollama (Gemma 4) |
+| **[sat-ai-vision](https://github.com/habe1111/sat-ai-vision)**<br><sub>2026-10</sub> | Draw an area on the map; the local server analyzes that aerial photo and an on-device VLM describes it in Japanese. Commercial imagery terms were checked against primary sources; the land-cover resolution and the VLM were chosen by measuring and blind-scoring six sites. Also tested whether super-resolution trained on 0.2 m open data improves ship detection: image quality rose (+1.6 dB PSNR) but detection did not, so it was not adopted.<br>地図で囲んだ範囲の空中写真を手元のサーバーで解析し、ローカルの AI が日本語で説明する Web アプリ。商用画像の利用規約を一次資料で確かめて国土地理院の写真を採用し、土地被覆を推論する解像度と AI のモデルは 6 地点の実測と盲検採点で決めました。0.2 m のオープンデータで学習した超解像で船の検出が良くなるかも検証し、画質は上がっても検出は改善しないことを確かめて不採用にしました。 | Next.js 16 · MapLibre GL JS · ONNX Runtime (FLAIR-INC) · Ollama (Gemma 4) · PyTorch |
 
 ## Services / ご支援できること
 
