@@ -44,6 +44,8 @@ Working prototypes, each built to answer one practical question: can this techno
   AIエージェントを活用した開発プロセス構築・生産性改善コンサルティング
 - **Applied ML prototyping** — object detection, source separation, zero-shot voice, local LLMs<br>
   応用MLのプロトタイピング（物体検出・音源分離・ゼロショット音声生成・ローカルLLM）
+- **Video production, end to end** — scenario, animation, generative-AI video, original BGM, and editing, all by one person<br>
+  動画制作の一貫対応：シナリオ作成・アニメーション・生成AI動画・BGM作成・動画編集を1人で（顧客への説明動画、イベントでのPR動画など）
 - **Cloud design and migration** — Google Cloud Run and AWS, with cost and dependency planning<br>
   クラウドインフラの設計・移行（Google Cloud Run／AWS）、移行コストと依存関係の棚卸しを含む
 
@@ -89,6 +91,19 @@ Hands-on verifications of emerging AI, written up for a general audience on the 
   <sub>Zero-shot voice generation with Seed-VC, tuned for local Apple Silicon</sub>
 - [音楽生成AIだけじゃない、AIで音楽がもっと面白くなる！](https://support.digion.com/blog/2024/10/digionsound_u/)<br>
   <sub>Multi-track source separation in the browser via spectral learning — exhibited at CEATEC</sub>
+
+## Video Production / 動画制作
+
+From scenario writing through animation, generative-AI video, original BGM, and editing — I can produce a video on my own, end to end. Suited to explainer videos for customers and promotional videos for events.<br>
+動画のシナリオ作成から、アニメーション、生成AI動画、BGMの作成、動画編集までを1人で行えます。顧客への説明動画や、イベントでのPR動画などに活用できます。
+
+Produced at DigiOn and published on the DiXiM Official Channel (click to play on YouTube):<br>
+前職（株式会社デジオン）で制作し、公式 YouTube チャンネルで公開された動画です（画像を押すと YouTube で再生します）。
+
+| | |
+| --- | --- |
+| [![録画番組をクラウド保存！「DiXiM U Cloud」紹介](https://img.youtube.com/vi/FmXFjabYkH8/hqdefault.jpg)](https://youtu.be/FmXFjabYkH8) | [![イナリス™️ Powered by DiXiM Imaging AI](https://img.youtube.com/vi/d4BqGYgpZco/hqdefault.jpg)](https://youtu.be/d4BqGYgpZco) |
+| **[録画番組をクラウド保存！「DiXiM U Cloud」紹介](https://youtu.be/FmXFjabYkH8)**<br><sub>Product introduction for a cloud recording service</sub> | **[イナリス™️ Powered by DiXiM Imaging AI](https://youtu.be/d4BqGYgpZco)**<br><sub>Product video</sub> |
 
 ## Background / 経歴
 
