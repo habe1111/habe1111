@@ -110,7 +110,7 @@ Produced at DigiOn and published on the DiXiM Official Channel (click to play on
 |  |  |  |
 | --- | --- | --- |
 | **2003–2026** | **DigiOn,&nbsp;Inc.** | Product planning, R&D, and marketing. Led solo PoC work across AI, audio/image analysis, satellite data, and WebGIS.<br>株式会社デジオン — 製品企画・研究開発・マーケティングを歴任。AI・音響／画像解析・衛星データ・WebGIS を横断する PoC を単独で主導。 |
-| **1985–2003** | **NJK&nbsp;Corp.**<br><sub>now&nbsp;NTT&nbsp;DATA&nbsp;NJK</sub> | Industrial, control, and mission-critical systems in assembler, C, COBOL, and Fortran.<br>株式会社NJK（現：株式会社NTTデータNJK）— 産業用・制御系・基幹系システムの開発。 |
+| **1985–2003** | **NJK&nbsp;Corp.**<br><sub>now&nbsp;NTT&nbsp;DATA&nbsp;NJK</sub> | Telecom and embedded-control system development in assembler, C, COBOL, and Fortran, dispatched to major telecom and electronics makers: team lead on telecom systems at NTT DATA; mobile-phone mail system and disaster-prevention radio system lead at MSE; DTP (electronic editing/printing) system at Kyushu Matsushita Electric; telephone-exchange test system at NEC Communication Systems.<br>株式会社エヌジェーケー（現：株式会社NTTデータNJK）— 大手通信・電機メーカーへ技術者として常駐し、アセンブラ・C・COBOL・Fortranで通信・制御系システムを開発。NTTデータで通信システムの開発リーダー、MSEで携帯電話向けメール通信システムと防災無線通信システムの開発（リーダー）、九州松下電器でDTPシステム、NEC通信システムで電話交換機のテストシステムを担当。 |
 
 <!-- ─────────────────────────────────────────────────────────────
      ニュースリリース後に職務経歴書を公開する場合は、下記の節を有効にしてください。
